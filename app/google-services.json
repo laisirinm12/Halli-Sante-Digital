@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "597900768151",
+    "project_id": "hallisanthedigital-9306e",
+    "storage_bucket": "hallisanthedigital-9306e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597900768151:android:3e11c0ee3a8104be74cad2",
+        "android_client_info": {
+          "package_name": "com.hallisanthe.digital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSiyRTjT--Nxo88ZPKahaMpfp3mG5_-gA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
